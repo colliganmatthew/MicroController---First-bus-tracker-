@@ -1,4 +1,4 @@
-# microPlatform
+# FIRST BUS TRACKER _ PlatformIO with FreeRTOS implementation
 
 PlatformIO template project for use with microcontrollers
 
